@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2011 Volker Götz
+# SPDX-FileCopyrightText: 2020-2026 Thorsten Roth
+# SPDX-License-Identifier: BSD-2-Clause
+
 TEMPLATE   = app
 
 TARGET     = nuspellchecker-qt
@@ -8,7 +12,7 @@ DEFINES   += QT_NO_FOREACH
 
 CONFIG(debug, debug|release) {
   CONFIG  += warn_on
-  DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x060900
+  DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x060c00
 }
 
 SOURCES   += main.cpp \
